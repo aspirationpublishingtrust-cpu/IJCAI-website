@@ -679,6 +679,121 @@
 },
  
 {
+"id":"IJCAI-Vol1-Issue3-4",
+
+"title":"A Comparative Experimental Analysis of Integrity Verification and Signature-Based Authentication in Simplified Encrypted Messaging Models",
+
+"authors":[
+"Sudip Kumar Palit",
+"Mohuya Chakraborty"
+],
+
+"affiliations":[
+"Cybersecurity Centre of Excellence, University of Engineering and Management, Kolkata, India"
+],
+
+"abstract":"To protect message confidentiality and detect unauthorized alterations to messages over digital media cryptographic mechanisms are used that rely heavily on End-to-End Encrypted (E2EE) messaging protocol. In this paper we have executed controlled experiments to compare three simplified message-protection models: (A) AESCBC encryption with HMAC-based integrity verification; (B) encryption followed by an Ed25519 signature over the complete authenticated ciphertext envelope; and (C) an Ed25519 signature over the plaintext followed by AES-CBC encryption and HMAC authentication. We have implemented these models in Python and evaluated them using a local Streamlit-based simulator. In these simulations we have deliberately introduced a single-bit modification into the ciphertext in the tampering condition. It was verified that all three models accepted the original message and banned the altered payload. The received payload sizes were 96 bytes for Model A and 160 bytes for Models B and C. Across 100 repeated local executions, the median processing times for unmodified messages were 0.26950 ms, 0.46860 ms, and 0.49735 ms for Models A, B, and C, respectively. The results illustrate the processing and payload overhead associated with signaturebased constructions in this specific implementation. They demonstrate detection of the tested ciphertext modification, not successful
+undetected message manipulation. The study is limited to simplified constructions and does not evaluate the Double Ratchet, per-message key evolution, replay resistance, network latency, or a public-key infrastructure for binding signing keys to real-world identities.",
+
+"keywords": [
+ "end-to-end encryption", "message integrity", "HMAC", "Ed25519", "digital signatures", "ciphertext modification", "deniability"
+],
+
+"doi":"https://doi.org/10.67872/ijcai.132026004",
+
+"pdf":"articles/Vol1/Issue3/IJCAI-Vol1-Issue3-4.pdf",
+
+"volume":"1",
+
+"issue":"3",
+
+"pages":"382-395",
+
+"received":"12 Oct 2026",
+
+"accepted":"30 Nov 2026",
+
+"published":"4 Dec 2026",
+
+"license":"CC BY 4.0"
+},
+{
+"id":"IJCAI-Vol1-Issue3-5",
+
+"title":"Exogenous Neural Network Based Converter Controller for Battery Electric Vehicles",
+
+"authors":[
+"Poulomi Mukherjee",
+"Arabinda Chakraborty"
+],
+
+"affiliations":[
+"Institute of Engineering and Management, New Town Sector (School of University of Engineering and Management), Kolkata, India."
+],
+
+"abstract":"TBattery Electric Vehicles (BEVs) depend greatly upon power electronics converters for managing bidirectional power flow between batteries, DC links and electric traction motors. Conventional proportional-integral (PI) and proportionalintegral- derivative (PID) controllers are widely used because of their simplicity. However, their performance can deteriorate under battery-voltage variation, nonlinear converter behavior, rapidly changing load conditions, regenerative braking, and parameter uncertainty. AI and ML offer an alternative to this by learning the nonlinear relationship between converter states and optimally controlled switching actions. This paper proposes a Nonlinear AutoRegressive with Exogenous Neural Network (NARX - NN) based controller for the voltage source converter (VSC) of a BEV, fed directly from a rechargeable battery. This approach uses the voltage error and the previous control signal as inputs and generates the VSC reference signal. The controller regulates the VSC output line-to-line voltage during discharging and the battery voltage during charging. NARX-NN is trained by results of tuned PI controller output for various EV conditions. The study is performed in MATLAB/Simulink platform. Simulation over a 25 s acceleration, cruise and regenerative-braking",
+
+"keywords": [
+ "Battery Electric Vehicle", "Voltage Source Converter", "NARX", "artificial neural network", "converter control", "regenerative braking"
+],
+
+"doi":"https://doi.org/10.67872/ijcai.132026005",
+
+"pdf":"articles/Vol1/Issue3/IJCAI-Vol1-Issue3-5.pdf",
+
+"volume":"1",
+
+"issue":"3",
+
+"pages":"396-406",
+
+"received":"17 Oct 2026",
+
+"accepted":"4 Dec 2026",
+
+"published":"10 Dec 2026",
+
+"license":"CC BY 4.0"
+},
+{
+"id":"IJCAI-Vol1-Issue3-6",
+
+"title":"The Gap Between Artificial Intelligence and Human Civilisation - Is Our Over Dependency on AI a Threat to Human Civilisation?",
+
+"authors":[
+"Jayanta Chakraborty"
+],
+
+"affiliations":[
+"Former Director and Scientist E, Government of India, Independent Researcher, India."
+],
+
+"abstract":"Artificial Intelligence (AI) is transforming technology, economies and society by processing vast data, generating knowledge, automating tasks and supporting decisions. Yet its rapid growth reveals a widening gap between technological capabilities and society's preparedness to understand, govern and use it responsibly. This gap spans unequal access, AI literacy, institutional readiness, ethics, governance, economic distribution and critical evaluation of AI outputs. While AI aids discovery, its link to genuine innovation needs deeper study, as technological progress alone cannot ensure broad social development. This paper examines the gap between AI advancement and human Civilisation’s readiness, exploring human–machine intelligence dynamics via a conceptual approach backed by literature, empirical studies and institutional reports. Harvard Business School and Boston Consulting Group research shows AI boosts productivity within its capability frontier but reduces performance beyond it, underscoring human judgement and critical thinking. The study identifies seven major gaps: technological capability versus human readiness; unequal access and digital inclusion; AI dependence versus independent intelligence; productivity versus equitable economic and employment distribution; innovation versus institutional governance; AI infrastructure versus environmental sustainability; and human Civilisation versus autonomous intelligence. To address these challenges, the paper proposes the Human–AI Civilisation Readiness Framework (HACRF), integrating technology, human competence, education, governance, economic inclusion, sustainability and Civilisation readiness. AI progress must be measured not merely by computational power or automation, but by human welfare, equity and sustainability—ensuring societal readiness advances with technology for all humanity.",
+
+"keywords": [
+ "Artificial Intelligence", "Human Civilisation", "Society readiness", "Digital Divide/Accessibility", "Technological Transformation", "AI Governance", "Human Intelligence", "Artificial General Intelligence", "Future Society", "Post-
+Human Futures"
+],
+
+"doi":"https://doi.org/10.67872/ijcai.132026006",
+
+"pdf":"articles/Vol1/Issue3/IJCAI-Vol1-Issue3-6.pdf",
+
+"volume":"1",
+
+"issue":"3",
+
+"pages":"407-425",
+
+"received":"30 Nov 2026",
+
+"accepted":"10 Dec 2026",
+
+"published":"15 Dec 2026",
+
+"license":"CC BY 4.0"
+},
+{
 "id":"IJCAI 1(1)",
 
 "title":"Interdisciplinary Journal of Computing & AI Vol 1, Issue 1",
