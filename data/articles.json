@@ -25,7 +25,7 @@
 
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.18228018",
+"doi":"https://doi.org/10.67872/ijcai.112026001",
 
 "pdf":"articles/Vol1/Issue1/IJCAI-Vol1-Issue1-1.pdf",
 
@@ -104,7 +104,7 @@
 "Augmented reality", "Biometric security", "Computer vision", "MediaPipe", "Real-time face detection", "Virtual try-on", "Web-based AR"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.19047077",
+"doi":"https://doi.org/10.67872/ijcai.112026003",
 
 "pdf":"articles/Vol1/Issue1/IJCAI-Vol1-Issue1-3.pdf",
 
@@ -144,7 +144,7 @@
 "Blockchain incentives", "Federated learning", "Low-latency aggregation", "Privacy-preserving advertising", "Smart contract rewards", "XDC Network"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.19434964",
+"doi":"https://doi.org/10.67872/ijcai.112026004",
 
 "pdf":"articles/Vol1/Issue1/IJCAI-Vol1-Issue1-4.pdf",
 
@@ -223,7 +223,7 @@
 "Water governance", "Artificial intelligence", "Rural India", "Sustainable water management", "Public policy"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.19625242",
+"doi":"https://doi.org/10.67872/ijcai.112026006",
 
 "pdf":"articles/Vol1/Issue1/IJCAI-Vol1-Issue1-6.pdf",
 
@@ -302,7 +302,7 @@
 "Contrastive-Generative Pretraining", "Modal Representation", "Image Captioning", "Multimodal Transformers"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.20445840",
+"doi":"https://doi.org/10.67872/ijcai.122026001",
 
 "pdf":"articles/Vol1/Issue2/IJCAI-Vol1-Issue2-1.pdf",
 
@@ -342,7 +342,7 @@
 "Steady-State Visual Evoked Potential (SSVEP),", "Brain–Computer Interface (BCI)", "Electroencephalography (EEG)", "Filter Bank Canonical Correlation Analysis (FBCCA)", "Convolutional Neural Networks (CNN)", "EEGNet", "Hybrid Models", "Two-Stage Classification", "Domain Adaptation", "Temporal Feature Extraction", "BCI Speller Systems", "Signal Processing", "Deep Learning", "Human–Computer Interaction"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.20620646",
+"doi":"https://doi.org/10.67872/ijcai.122026002",
 
 "pdf":"articles/Vol1/Issue2/IJCAI-Vol1-Issue2-2.pdf",
 
@@ -379,7 +379,7 @@
 "Universal Health Coverage", "Machine Learning, Urbanization", "Socioeconomic Factors", "Predictive Modeling", "Healthcare Infrastructure"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.20839377",
+"doi":"https://doi.org/10.67872/ijcai.122026004",
 
 "pdf":"articles/Vol1/Issue2/IJCAI-Vol1-Issue2-4.pdf",
 
@@ -419,7 +419,7 @@
 "Deepfake Detection", "Ensemble Learning", "EfficientNetB0", "EfficientNetB0", "VGG16", "Convolutional Neural Network", "Majority Voting", "Transfer Learning", "Image Forensics"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.21056022",
+"doi":"https://doi.org/10.67872/ijcai.122026003",
 
 "pdf":"articles/Vol1/Issue2/IJCAI-Vol1-Issue2-3.pdf",
 
@@ -458,7 +458,7 @@
 "Behavioral Analysis", "File System Monitoring", "I/O Request Packets (IRP)", "Machine Learning", "Shannon’s Entropy", "Ransomware Detection", "Real-Time Security", "Zero-Day Attacks"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.21127413",
+"doi":"https://doi.org/10.67872/ijcai.122026005",
 
 "pdf":"articles/Vol1/Issue2/IJCAI-Vol1-Issue2-5.pdf",
 
@@ -543,7 +543,7 @@
 "Cyber-Physical Systems", "IoT Security", "GDPR", "DPDP Act 2023", "AI Governance", "Compliance-by-Design"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.21668409",
+"doi":"https://doi.org/10.67872/ijcai.122026007",
 
 "pdf":"articles/Vol1/Issue2/IJCAI-Vol1-Issue2-7.pdf",
 
@@ -807,14 +807,10 @@
 "abstract":"I have the honor of holding the position of Editor-in-Chief for the Interdisciplinary Journal of Computing & AI (IJCAI). It is with great pride and enthusiasm that I introduce the first issue of the Interdisciplinary Journal of Computing & AI (IJCAI). This inaugural edition represents our vision of creating a rigorous, inclusive, and forward-looking platform for cutting-edge research at the intersection of computing and artificial intelligence. The articles featured in this issue have undergone a careful peer-review process and reflect both depth and diversity in research. We are honored to include contributions from esteemed institutions across the United States, Sweden, and India, demonstrating the global relevance of the themes we aim to promote. A key highlight of this issue is that all published papers are indexed in OpenAIRE, reinforcing our commitment to open-access dissemination, research transparency, and international discoverability. This milestone significantly enhances the academic reach and credibility of the work published in IJCAI. The acceptance rate for this issue is 35%. Each paper embodies originality, methodological soundness, and relevance to current technological challenges. As Editor-in-Chief, I would like to express my gratitude to the authors for their valuable contributions, the reviewers for their insightful feedback, and the editorial board for their unwavering support in maintaining the quality and integrity of this publication. We are committed to continuously improving the journal’s standards and expanding its reach through recognized indexing platforms and global collaborations. We invite researchers and practitioners to contribute to future issues and be part of this growing academic community.",
 
 "keywords": [
-"A clinically significant study on predicting 28-day readmission risks in heart failure patients, contributing to data-driven healthcare", "A comparative and optimization-focused analysis of GPU power management using Python and MATLAB simulations",
-"An innovative AI-based virtual try-on system enhanced with biometric security for design and user personalization", "A novel blockchain-enabled federated learning platform enabling privacy-preserving ad preference modelling and decentralized creator reward distribution",
-"A novel integration of computational fluid dynamics with post-quantum secure control in cyber-physical systems",
-"Artificial intelligence in the governance of rural water systems and investigating the challenges, opportunities and sustainability in India",
-"Advancements in privacy-preserving online communication through hybrid cryptographic frameworks"
+"Interdisciplinary", "Computing", "AI"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.19674476",
+"doi":"https://doi.org/10.67872/ijcai.v1i1",
 
 "pdf":"articles/Vol1/Issue1/IJCAI 1(1).pdf",
 
@@ -824,9 +820,9 @@
 
 "pages":"i–vii; 1-161",
 
-"received":"10 Jan 2026",
+"received":"10 Apr 2026",
 
-"accepted":"30 Apr 2026",
+"accepted":"15 Apr 2026",
 
 "published":"30 Apr 2026",
 
@@ -851,9 +847,9 @@
 "Interdisciplinary", "Computing", "AI"
 ],
 
-"doi":"https://doi.org/10.5281/zenodo.21672521",
+"doi":"https://doi.org/10.67872/ijcai.v1i2",
 
-"pdf":"articles/Vol1/Issue1/IJCAI 1(2).pdf",
+"pdf":"articles/Vol1/Issue2/IJCAI 1(2).pdf",
 
 "volume":"1",
 
@@ -861,11 +857,48 @@
 
 "pages":"i-xiv, 162-314",
 
-"received":"23 Apr 2026",
+"received":"10 Jul 2026",
 
-"accepted":"31 Jul 2026",
+"accepted":"15 Jul 2026",
 
 "published":"31 Jul 2026",
+
+"license":"CC BY 4.0"
+},
+{
+"id":"IJCAI 1(3)",
+
+"title":"Interdisciplinary Journal of Computing & AI Vol 1, Issue 3",
+
+"authors":[
+"Mohuya Chakraborty, (Ed.)"
+],
+
+"affiliations":[
+"Cybersecurity Centre of Excellence, University of Engineering and Management, Kolkata, India"
+],
+
+"abstract":"It is a pleasure to present Volume 1, Issue 3 of the Interdisciplinary Journal of Computing & AI (IJCAI). With each successive issue, IJCAI continues to strengthen its commitment to providing a credible platform for original, ethically grounded, and interdisciplinary scholarship. The encouraging response from researchers across India reflects the growing interest in a publication environment that values scientific rigour, fairness in evaluation, transparency, and constructive engagement with authors. The present issue brings together six research contributions spanning several important and emerging areas of science and technology. The published works explore the application of artificial intelligence and machine learning in medical image analysis and precision healthcare, intelligent predictive modelling for sustainable water resource management and agricultural applications, experimental approaches to cryptographic integrity and authentication in secure communication systems, advanced control strategies for electric vehicle technologies, and the broader societal implications of increasing dependence on artificial intelligence. Collectively, these studies illustrate how computing and AI are influencing diverse domains while opening new avenues for research, innovation, and practical application.",
+
+"keywords": [
+"Interdisciplinary", "Computing", "AI"
+],
+
+"doi":"https://doi.org/10.67872/ijcai.v1i3",
+
+"pdf":"articles/Vol1/Issue3/IJCAI 1(3).pdf",
+
+"volume":"1",
+
+"issue":"2",
+
+"pages":"i-xiii, 315-425",
+
+"received":"10 Dec 2026",
+
+"accepted":"15 Dec 2026",
+
+"published":"31 Dec 2026",
 
 "license":"CC BY 4.0"
 }
